@@ -1,0 +1,262 @@
+/* =========================================================
+   🔥 PREMIUM CUSTOM VS CODE CSS
+   Enhanced Gradient Syntax • Neon Glow • Glass UI
+   ========================================================= */
+
+/* ===== Gradient Syntax Highlighting ===== */
+.mtk10 {
+    color: #ff79c6;
+    background-image: linear-gradient(45deg, #ff61d2, #fe908f);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(255, 97, 210, 0.5);
+}
+
+.mtk5 {
+    color: #50fa7b;
+    background-image: linear-gradient(45deg, #11998f, #38ef7d);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(56, 239, 125, 0.4);
+}
+
+.mtk3 {
+    color: #bd93f9;
+    background-image: linear-gradient(45deg, #753a88, #cc2b5e);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    font-weight: 600;
+    text-shadow: 0 0 10px rgba(204, 43, 94, 0.5);
+}
+
+.mtk8 {
+    color: #f1fa8c;
+    background-image: linear-gradient(45deg, #ff7e5f, #feb47b);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    font-weight: 600;
+    text-shadow: 0 0 10px rgba(255, 126, 95, 0.5);
+}
+
+/* ===== Enhanced Link Indicator ===== */
+.monaco-editor .detected-link,
+.monaco-editor .detected-link-active {
+    text-decoration: none;
+    border-bottom: 4px dotted #efdf62;
+    transition: 0.2s ease-in-out;
+}
+
+.monaco-editor .detected-link:hover {
+    border-bottom: 4px solid #efdf62;
+}
+
+/* ===== Color Picker Decoration ===== */
+.hc-black .colorpicker-color-decoration,
+.vs-dark .colorpicker-color-decoration {
+    border: 0.1em solid #eee;
+    border-radius: 50%;
+}
+
+/* ===== Animated Active Tab Border ===== */
+.monaco-workbench .part.editor>.content .editor-group-container>.title .tabs-container>.tab.active.tab-border-top>.tab-border-top-container,
+.monaco-workbench .part.editor>.content .editor-group-container>.title .tabs-container>.tab.selected.tab-border-top>.tab-border-top-container {
+    height: 5px;
+    background-image: linear-gradient(90deg, #ff5f6d, #ff512f, #dd2476);
+    background-size: 300% 100%;
+    animation: borderTopActive 4s linear infinite;
+}
+
+@keyframes borderTopActive {
+    to {
+        background-position: 200%;
+    }
+}
+
+/* =========================================================
+   🧊 GLASS UI + MODERN ROUNDED BORDERS
+   ========================================================= */
+
+.monaco-editor, .mtk1 {
+    font-family: "Fira Code", "JetBrains Mono", monospace !important;
+    font-size: 15px !important;
+}
+
+/* Panels */
+.part, .editor-container, .tabs-container {
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    backdrop-filter: blur(12px);
+}
+
+/* Glow shadow for panels */
+.part, .editor-container {
+    box-shadow: 0 6px 24px rgba(0,0,0,0.3);
+}
+
+/* Transparent tabs */
+.tab {
+    border-radius: 10px !important;
+    margin-right: 6px !important;
+    background-color: rgba(255,255,255,0.04) !important;
+    transition: 0.2s ease-in-out;
+}
+
+.tab:hover {
+    background-color: rgba(255,255,255,0.08) !important;
+}
+
+.tab.active {
+    background-color: rgba(255,255,255,0.15) !important;
+    backdrop-filter: blur(6px);
+}
+
+/* Glowing tab text */
+.tab .label-name {
+    text-shadow: 0 0 6px rgba(255,255,255,0.4);
+}
+
+/* Smooth scrollbars */
+::-webkit-scrollbar {
+    width: 8px !important;
+}
+::-webkit-scrollbar-thumb {
+    border-radius: 20px !important;
+    background: rgba(255,255,255,0.25) !important;
+    transition: 0.2s;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255,255,255,0.4) !important;
+}
+
+/* Floating animation for active editor */
+.editor-container.active {
+    animation: floatPanel 6s ease-in-out infinite;
+}
+@keyframes floatPanel {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+}
+
+/* Glow around current line */
+.monaco-editor .current-line {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    box-shadow: inset 0 0 10px rgba(255,255,255,0.1);
+    border-radius: 6px;
+}
+/* ----- Global Cleaner ----- */
+* {
+    scroll-behavior: smooth !important;
+    text-rendering: optimizeLegibility !important;
+}
+
+.editor-container.active {
+  animation: floatPanel 3s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes floatPanel {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    animation-timing-function: cubic-bezier(0.45, 0.05, 0.55, 0.95);
+  }
+  25% {
+    transform: translateY(-6px) scale(1.02);
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.01);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+  75% {
+    transform: translateY(-8px) scale(1.03);
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+}
+
+/* Alternative smoother version */
+.editor-container.smooth-float {
+  animation: smoothFloat 4s ease-in-out infinite;
+}
+
+@keyframes smoothFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Enhanced with shadow and glow effects */
+.editor-container.premium-float {
+  animation: premiumFloat 3.5s ease-in-out infinite;
+  position: relative;
+}
+
+@keyframes premiumFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0.1deg);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+  33% {
+    transform: translateY(-6px) rotate(0.05deg);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  }
+  66% {
+    transform: translateY(-4px) rotate(0.15deg);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Quick and subtle version */
+.editor-container.subtle-float {
+  animation: subtleFloat 2s ease-in-out infinite;
+}
+
+@keyframes subtleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+/* Try these alternative selectors */
+.monaco-workbench .part.activitybar .composite-bar .action-label.codicon-account {
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    background-image: url("file:///home/chaldev/custom/cross.jpg") !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    width: 32px !important;
+    height: 32px !important;
+    font-size: 0 !important;
+    animation: avatarPulse 4s ease-in-out infinite !important;
+    border-radius: 6px !important;
+    transition: all 0.3s ease !important;
+}
+
+/* Remove the default icon content */
+.monaco-workbench .part.activitybar .composite-bar .action-label.codicon-account::before {
+    content: "" !important;
+}
+
+/* Hover effect */
+.monaco-workbench .part.activitybar .composite-bar .action-label.codicon-account:hover {
+    transform: scale(1.2) !important;
+    filter: brightness(1.3) !important;
+}
+
+@keyframes avatarPulse {
+    0%, 100% {
+        transform: scale(1);
+        filter: brightness(1);
+    }
+    50% {
+        transform: scale(1.1);
+        filter: brightness(1.2);
+    }
+}
